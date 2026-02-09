@@ -1,0 +1,219 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.easm-v2-app {
+  /* Light mode - default */
+  --background: 0 0% 100%;
+  --foreground: 224 71% 4%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 224 71% 4%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 224 71% 4%;
+
+  /* Primary - Cyber blue */
+  --primary: 217 91% 60%;
+  --primary-foreground: 0 0% 98%;
+  --primary-glow: 217 91% 70%;
+
+  /* Secondary - Steel blue */
+  --secondary: 210 40% 96%;
+  --secondary-foreground: 224 71% 4%;
+
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+
+  --accent: 142 76% 36%;
+  --accent-foreground: 0 0% 98%;
+
+  /* Security status colors */
+  --critical: 0 84% 60%;
+  --critical-foreground: 0 0% 98%;
+  --warning: 38 92% 50%;
+  --warning-foreground: 224 71% 4%;
+  --success: 142 76% 36%;
+  --success-foreground: 0 0% 98%;
+  --info: 199 89% 48%;
+  --info-foreground: 0 0% 98%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+
+  --border: 220 13% 91%;
+  --input: 220 13% 91%;
+  --ring: 217 91% 60%;
+
+  --radius: 0.5rem;
+
+  --sidebar-background: 0 0% 98%;
+  --sidebar-foreground: 240 5.3% 26.1%;
+  --sidebar-primary: 240 5.9% 10%;
+  --sidebar-primary-foreground: 0 0% 98%;
+  --sidebar-accent: 240 4.8% 95.9%;
+  --sidebar-accent-foreground: 240 5.9% 10%;
+  --sidebar-border: 220 13% 91%;
+  --sidebar-ring: 217.2 91.2% 59.8%;
+
+  /* Apply base styles */
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  min-height: 100vh;
+}
+
+.easm-v2-app.dark {
+  /* Dark mode - cybersecurity theme */
+  --background: 220 13% 9%;
+  --foreground: 210 40% 98%;
+
+  --card: 220 13% 11%;
+  --card-foreground: 210 40% 98%;
+
+  --popover: 220 13% 11%;
+  --popover-foreground: 210 40% 98%;
+
+  --primary: 217 91% 60%;
+  --primary-foreground: 220 13% 9%;
+
+  --secondary: 215 25% 27%;
+  --secondary-foreground: 210 40% 98%;
+
+  --muted: 215 14% 34%;
+  --muted-foreground: 217 10% 64%;
+
+  --accent: 142 76% 36%;
+  --accent-foreground: 220 13% 9%;
+
+  /* Security status colors - dark mode */
+  --critical: 0 84% 60%;
+  --critical-foreground: 210 40% 98%;
+  --warning: 38 92% 50%;
+  --warning-foreground: 220 13% 9%;
+  --success: 142 76% 36%;
+  --success-foreground: 220 13% 9%;
+  --info: 199 89% 48%;
+  --info-foreground: 220 13% 9%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 215 14% 34%;
+  --input: 215 14% 34%;
+  --ring: 217 91% 60%;
+
+  --sidebar-background: 240 5.9% 10%;
+  --sidebar-foreground: 240 4.8% 95.9%;
+  --sidebar-primary: 224.3 76.3% 48%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 240 3.7% 15.9%;
+  --sidebar-accent-foreground: 240 4.8% 95.9%;
+  --sidebar-border: 240 3.7% 15.9%;
+  --sidebar-ring: 217.2 91.2% 59.8%;
+}
+
+/* Apply styles only within .easm-v2-app */
+.easm-v2-app * {
+  border-color: hsl(var(--border));
+}
+
+/* Ensure all Tailwind classes work within the scoped context */
+.easm-v2-app .bg-background {
+  background-color: hsl(var(--background));
+}
+.easm-v2-app .text-foreground {
+  color: hsl(var(--foreground));
+}
+.easm-v2-app .bg-primary {
+  background-color: hsl(var(--primary));
+}
+.easm-v2-app .text-primary {
+  color: hsl(var(--primary));
+}
+.easm-v2-app .text-primary-foreground {
+  color: hsl(var(--primary-foreground));
+}
+.easm-v2-app .bg-secondary {
+  background-color: hsl(var(--secondary));
+}
+.easm-v2-app .text-secondary {
+  color: hsl(var(--secondary));
+}
+.easm-v2-app .text-secondary-foreground {
+  color: hsl(var(--secondary-foreground));
+}
+.easm-v2-app .bg-card {
+  background-color: hsl(var(--card));
+}
+.easm-v2-app .text-card-foreground {
+  color: hsl(var(--card-foreground));
+}
+.easm-v2-app .text-muted-foreground {
+  color: hsl(var(--muted-foreground));
+}
+.easm-v2-app .bg-muted {
+  background-color: hsl(var(--muted));
+}
+.easm-v2-app .text-destructive {
+  color: hsl(var(--destructive));
+}
+.easm-v2-app .bg-destructive {
+  background-color: hsl(var(--destructive));
+}
+.easm-v2-app .text-destructive-foreground {
+  color: hsl(var(--destructive-foreground));
+}
+.easm-v2-app .text-critical {
+  color: hsl(var(--critical));
+}
+.easm-v2-app .bg-critical {
+  background-color: hsl(var(--critical));
+}
+.easm-v2-app .text-critical-foreground {
+  color: hsl(var(--critical-foreground));
+}
+.easm-v2-app .text-warning {
+  color: hsl(var(--warning));
+}
+.easm-v2-app .bg-warning {
+  background-color: hsl(var(--warning));
+}
+.easm-v2-app .text-warning-foreground {
+  color: hsl(var(--warning-foreground));
+}
+.easm-v2-app .text-success {
+  color: hsl(var(--success));
+}
+.easm-v2-app .bg-success {
+  background-color: hsl(var(--success));
+}
+.easm-v2-app .text-success-foreground {
+  color: hsl(var(--success-foreground));
+}
+.easm-v2-app .text-info {
+  color: hsl(var(--info));
+}
+.easm-v2-app .bg-info {
+  background-color: hsl(var(--info));
+}
+.easm-v2-app .text-info-foreground {
+  color: hsl(var(--info-foreground));
+}
+.easm-v2-app .text-accent {
+  color: hsl(var(--accent));
+}
+.easm-v2-app .bg-accent {
+  background-color: hsl(var(--accent));
+}
+.easm-v2-app .text-accent-foreground {
+  color: hsl(var(--accent-foreground));
+}
+.easm-v2-app .border {
+  border-color: hsl(var(--border));
+}
+.easm-v2-app .border-border {
+  border-color: hsl(var(--border));
+}
+.easm-v2-app .ring-ring {
+  --tw-ring-color: hsl(var(--ring));
+}

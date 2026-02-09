@@ -1,0 +1,1 @@
+export { EnhancedThreatChart as ThreatChart } from './EnhancedThreatChart';
